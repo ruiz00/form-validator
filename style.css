@@ -1,0 +1,190 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+@font-face {
+    font-family: 'Norse Bold';
+    src: url('https://cdn.statically.io/gh/TheOdinProject/curriculum/5f37d43908ef92499e95a9b90fc3cc291a95014c/html_css/project-sign-up-form/Norse-Bold.otf') format('opentype');
+}
+
+body {
+    font-family: system-ui, -apple-system, sans-serif;
+    background-color: #F9FAFB;
+    color: #111827;
+    height: 100vh;
+    display: flex;
+}
+
+.container {
+    display: flex;
+    width: 100%;
+    height: 100%;
+}
+
+
+.sidebar {
+    flex: 0 0 35vw; 
+    background-image: url('https://images.unsplash.com/photo-1585409677983-0f6c41ca9c3b?ixlib=rb-4.0.3&auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.logo-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.4); /* Dark semi-transparent background */
+    padding: 20px 0;
+    width: 100%;
+    margin-top: -150px; 
+}
+
+.logo-img {
+    height: 80px;
+    margin-right: 15px;
+}
+
+.logo-text {
+    font-family: 'Norse Bold', serif;
+    font-size: 5rem;
+    color: white;
+    letter-spacing: 5px;
+}
+
+.image-credit {
+    position: absolute;
+    bottom: 10px;
+    width: 100%;
+    text-align: center;
+    color: rgba(255, 255, 255, 0.7);
+    font-size: 0.8rem;
+}
+
+.image-credit a {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: underline;
+}
+
+
+.main-content {
+    flex: 1; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: #F9FAFB;
+}
+
+.hero-text {
+    padding: 40px 50px;
+    font-size: 1.2rem;
+    font-weight: 500;
+    line-height: 1.6;
+    background-color: #F9FAFB;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+    max-width: 700px;
+}
+
+
+.form-section {
+    background-color: white;
+    padding: 30px 50px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05); 
+}
+
+.form-section h2 {
+    margin-bottom: 20px;
+    font-size: 1.4rem;
+    color: #111827;
+}
+
+.form-row {
+    display: flex;
+    gap: 40px;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    max-width: 250px;
+}
+
+.input-group label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: #4B5563;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+
+
+.input-group input {
+    padding: 8px 12px;
+    border: 1px solid #E5E7EB;
+    border-radius: 4px;
+    font-size: 1rem;
+    transition: all 0.2s ease;
+}
+
+
+.input-group input:focus {
+    outline: none;
+    border-color: #2563EB; 
+    box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+
+input[type="password"]:invalid {
+    border-color: #B91C1C; /* Red border */
+    outline: none;
+}
+
+
+.submit-section {
+    padding: 40px 50px;
+    background-color: #F9FAFB;
+}
+
+.submit-section button {
+    background-color: #596D48; 
+    color: white;
+    border: none;
+    border-radius: 6px;
+    padding: 14px 45px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.2s ease;
+    margin-bottom: 25px;
+}
+
+.submit-section button:hover {
+    background-color: #4a5c3c;
+}
+
+.login-prompt {
+    font-size: 1rem;
+}
+
+.login-prompt a {
+    color: #596D48;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-prompt a:hover {
+    text-decoration: underline;
+}
